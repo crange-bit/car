@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>АвтоПлюс</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="animation.css">
+    </head>
+    <body class="d-flex flex-column min-vh-100">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">АвтоПлюс</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                        <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">О нас</a></li>
+                        <li class="nav-item"><a class="nav-link" href="reviews.html">Отзывы</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <section class="py-5">
+            <div class="container">
+                <h1 class="text-center mb-5">Отзывы клиентов</h1>
+                <div class="row g-4">
+                    <div class="col-md-4 border rounded p-2 zoomIn">
+                        <div class="h-100 d-flex flex-column">
+                            <div class="card-body">
+                                <blockquote class="blockquote">
+                                    <p>Отличный сервис! Машина пришла даже раньше обещанного срока, всё оформлено грамотно и прозрачно. Рекомендую всем, кто хочет сэкономить и получить качественное авто.</p>
+                                    <footer class="blockquote-footer">Алексей, Москва</footer>
+                                </blockquote>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 border rounded p-2 zoomIn">
+                        <div class="h-100 d-flex flex-column">
+                            <div class="card-body">
+                                <blockquote class="blockquote">
+                                    <p>Долго не могла выбрать подходящий вариант, но менеджер всё четко объяснил и помог с подбором. Очень довольна результатом — получила свою Honda в отличном состоянии.</p>
+                                    <footer class="blockquote-footer">Марина, Краснодар</footer>
+                                </blockquote>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 border rounded p-2 zoomIn">
+                        <div class="h-100 d-flex flex-column">
+                            <div class="card-body">
+                                <blockquote class="blockquote">
+                                    <p>Привезли Subaru Forester из США — состояние как у новой! Удивлён, насколько всё честно и профессионально. Скоро привезу жене её любимый кроссовер.</p>
+                                    <footer class="blockquote-footer">Илья, Санкт-Петербург</footer>
+                                </blockquote>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 border rounded p-2 zoomIn">
+                        <div class="h-100 d-flex flex-column">
+                            <div class="card-body">
+                                <blockquote class="blockquote">
+                                    <p>Работа с АвтоПлюс оставила только положительные эмоции. Поддержка на каждом этапе: подбор, аукцион, доставка, оформление. Всё четко и по договору.</p>
+                                    <footer class="blockquote-footer">Ольга, Новосибирск</footer>
+                                </blockquote>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 border rounded p-2 zoomIn">
+                        <div class="h-100 d-flex flex-column">
+                            <div class="card-body">
+                                <blockquote class="blockquote">
+                                    <p>Можно доверять! Прозрачные этапы оплаты, чёткая коммуникация, обновления о каждом шаге. Машина полностью соответствует описанию на сайте.</p>
+                                    <footer class="blockquote-footer">Денис, Казань</footer>
+                                </blockquote>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 border rounded p-2 zoomIn">
+                        <div class="h-100 d-flex flex-column">
+                            <div class="card-body">
+                                <blockquote class="blockquote">
+                                    <p>Это уже второй автомобиль, который я заказываю через АвтоПлюс. Как всегда: быстро, недорого и без лишней беготни. Спасибо всей команде!</p>
+                                    <footer class="blockquote-footer">Наталья, Екатеринбург</footer>
+                                </blockquote>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-5">
+            <div class="container fadeInLeft">
+                <h1 class="text-center mb-5">Оставить отзыв</h1>
+                <form class="row">
+                    <div class="col-md-6 mb-3">
+                        <input type="text" placeholder="Ваше имя" class="form-control">
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <input type="text" placeholder="Ваш город" class="form-control">
+                    </div>
+                    <div class="col-12 mb-3">
+                        <textarea class="form-control" rows="5" placeholder="Ваш отзыв..."></textarea>
+                    </div>
+                    <div class="col-12">
+                        <button class="btn btn-primary">Отправить</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+        <footer class="bg-dark text-white text-left py-3 mt-auto">
+            <a>Чернов Павел Сергеевич</a><br>
+            <a>ИРспк-223</a>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
